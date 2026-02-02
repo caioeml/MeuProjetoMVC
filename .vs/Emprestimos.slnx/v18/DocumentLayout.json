@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|c:\\users\\caioe\\source\\repos\\emprestimos\\emprestimos\\views\\emprestimo\\cadastrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|solutionrelative:emprestimos\\views\\emprestimo\\cadastrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|c:\\users\\caioe\\source\\repos\\emprestimos\\emprestimos\\views\\emprestimo\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|solutionrelative:emprestimos\\views\\emprestimo\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|c:\\users\\caioe\\source\\repos\\emprestimos\\emprestimos\\views\\emprestimo\\excluir.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|solutionrelative:emprestimos\\views\\emprestimo\\excluir.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|c:\\users\\caioe\\source\\repos\\emprestimos\\emprestimos\\views\\emprestimo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|solutionrelative:emprestimos\\views\\emprestimo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|c:\\users\\caioe\\source\\repos\\emprestimos\\emprestimos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|solutionrelative:emprestimos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|c:\\users\\caioe\\source\\repos\\emprestimos\\emprestimos\\wwwroot\\css\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|solutionrelative:emprestimos\\wwwroot\\css\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|c:\\users\\caioe\\source\\repos\\emprestimos\\emprestimos\\controllers\\emprestimocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C6F0EB-E33E-4DE3-89D3-C439DCDCE051}|Emprestimos\\Emprestimos.csproj|solutionrelative:emprestimos\\controllers\\emprestimocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "main.css",
+              "DocumentMoniker": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\wwwroot\\css\\main.css",
+              "RelativeDocumentMoniker": "Emprestimos\\wwwroot\\css\\main.css",
+              "ToolTip": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\wwwroot\\css\\main.css",
+              "RelativeToolTip": "Emprestimos\\wwwroot\\css\\main.css",
+              "ViewState": "AgIAAEI3AAAAAAAAAAAkwNk3AAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-02T20:24:41.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Emprestimos\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Emprestimos\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T20:23:35.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Excluir.cshtml",
+              "DocumentMoniker": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Emprestimo\\Excluir.cshtml",
+              "RelativeDocumentMoniker": "Emprestimos\\Views\\Emprestimo\\Excluir.cshtml",
+              "ToolTip": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Emprestimo\\Excluir.cshtml",
+              "RelativeToolTip": "Emprestimos\\Views\\Emprestimo\\Excluir.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T20:10:38.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Emprestimo\\Editar.cshtml",
+              "RelativeDocumentMoniker": "Emprestimos\\Views\\Emprestimo\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Emprestimo\\Editar.cshtml",
+              "RelativeToolTip": "Emprestimos\\Views\\Emprestimo\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T19:48:39.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Emprestimo\\Index.cshtml",
+              "RelativeDocumentMoniker": "Emprestimos\\Views\\Emprestimo\\Index.cshtml",
+              "ToolTip": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Emprestimo\\Index.cshtml",
+              "RelativeToolTip": "Emprestimos\\Views\\Emprestimo\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T15:57:03.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmprestimoController.cs",
+              "DocumentMoniker": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Controllers\\EmprestimoController.cs",
+              "RelativeDocumentMoniker": "Emprestimos\\Controllers\\EmprestimoController.cs",
+              "ToolTip": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Controllers\\EmprestimoController.cs",
+              "RelativeToolTip": "Emprestimos\\Controllers\\EmprestimoController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvy8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:47:41.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cadastrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Emprestimo\\Cadastrar.cshtml",
+              "RelativeDocumentMoniker": "Emprestimos\\Views\\Emprestimo\\Cadastrar.cshtml",
+              "ToolTip": "C:\\Users\\caioe\\source\\repos\\Emprestimos\\Emprestimos\\Views\\Emprestimo\\Cadastrar.cshtml",
+              "RelativeToolTip": "Emprestimos\\Views\\Emprestimo\\Cadastrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T15:30:03.156Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

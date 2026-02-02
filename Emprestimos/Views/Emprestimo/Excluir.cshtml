@@ -1,0 +1,34 @@
+﻿@model EmprestimosModel
+@{
+    ViewData["title"] = "Excluir Empréstimo";
+}
+
+<form method="post" asp-controller="Emprestimo" asp-action="Excluir">
+    <input type="hidden" asp-for="Id" />
+	<h2>Excluir Empréstimo</h2>
+    <div class="mb-3">
+        <label for="Recebedor" class="form-label">Recebedor</label>
+        <input type="text" class="form-control" asp-for="Recebedor" id="Recebedor" placeholder="Quem esta recebendo o livro?" disabled>
+        <span class="text-danger" asp-validation-for="Recebedor"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="Fornecedor" class="form-label">Fornecedor</label>
+        <input type="text" class="form-control" asp-for="Fornecedor" id="Fornecedor" placeholder="Quem esta emprestando o livro?" disabled>
+        <span class="text-danger" asp-validation-for="Fornecedor"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label" for="Livro">Livro</label>
+        <input type="text" class="form-control" asp-for="LivroEmprestado" id="Livro" placeholder="Qual livro esta sendo emprestado?" disabled>
+        <span class="text-danger" asp-validation-for="LivroEmprestado"></span>
+
+    </div>
+
+    <div class="d-flex gap-5 mt-5 ">
+        <button type="submit" class="btn btn-success align-items-center">Excluir</button>
+        <a class="btn btn-warning" asp-action="Index">Voltar</a>
+    </div>
+
+
+</form>
